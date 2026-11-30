@@ -24,14 +24,14 @@ Este repositório reúne a documentação produzida para a disciplina **Análise
 O objetivo do PsiConnect é representar, por meio da Análise Orientada a Objetos, uma solução capaz de centralizar e organizar:
 
 - Usuários;
-- Perfis e permissões;
+- Perfis e permissão ;
 - Psicólogos;
 - Pacientes;
 - Vínculos profissionais;
 - Disponibilidade dos psicólogos;
 - Agendamentos;
 - Confirmações e cancelamentos;
-- Lembretes por e-mail;
+- Lembrete por e-mail;
 - Registros conceituais de atendimento;
 - Auditoria das operações.
 
@@ -56,7 +56,7 @@ O escopo do PsiConnect contempla:
 - Consulta de auditoria;
 - Consulta de informações pelo paciente.
 
-Não fazem parte do escopo:
+Não faz parte do escopo:
 
 - Diagnóstico automatizado;
 - Prescrição de medicamentos;

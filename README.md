@@ -945,7 +945,7 @@ Responsável pela persistência, conexão com o Banco de Dados Relacional, audit
 - **Diagramas editáveis:** disponíveis em código Mermaid neste README;
 - **Modelo de persistência:** apresentado no DER e nas regras de integridade;
 - **Controle de versão:** realizado por meio do histórico de commits do GitHub;
-- **Vídeo-pitch:** [INSERIR LINK APÓS A GRAVAÇÃO].
+- **Vídeo-pitch:** https://drive.google.com/file/d/17JYmQqsTLeHgqwfB-Lw55ASOV5WwORyW/view?usp=sharing
 
 ---
 
